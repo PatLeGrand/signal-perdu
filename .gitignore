@@ -1,0 +1,19 @@
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+
+# Agents IA (Claude, Codex…) : configuration, mémoire et scripts
+.claude/
+.codex/
+.agents/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.mcp.json
+*.py
+__pycache__/
+
+# Identifiants locaux
+.aws/
