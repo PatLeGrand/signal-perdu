@@ -12,6 +12,16 @@
     "Technicien/originaux/Et merde pas de courant.m4a": "Technicien/S_Voix_PasDeCourant.wav",
     "Technicien/originaux/Devant la porte verrouillée.m4a": "Technicien/S_Voix_PorteVerrouillee.wav",
     "Technicien/originaux/Coup de hache.m4a": "Technicien/S_Voix_CoupHache.wav",
-    "Technicien/originaux/Carburant.m4a": "Technicien/S_Voix_Carburant.wav"
+    "Technicien/originaux/Carburant.m4a": "Technicien/S_Voix_Carburant.wav",
+    "Technicien/originaux/Courant retablit.m4a": "Technicien/S_Voix_CourantRetabli.wav",
+    "Technicien/originaux/Un ordinateur.m4a": "Technicien/S_Voix_Ordinateur.wav",
+    "Technicien/originaux/Un mot de passe.m4a": "Technicien/S_Voix_MotDePasse.wav",
+    "Technicien/originaux/Quand il cherche.m4a": "Technicien/S_Voix_Cherche.wav",
+    "Technicien/originaux/Quand il trouve le code en affichant le bon document.m4a": "Technicien/S_Voix_BonDossier.wav",
+    "Technicien/originaux/Il réussit à déverrouiller le pc.m4a": "Technicien/S_Voix_Deverrouille.wav",
+    "Technicien/originaux/Mail.m4a": "Technicien/S_Voix_Mail.wav",
+    "Technicien/originaux/Rapport d’incidence.m4a": "Technicien/S_Voix_Rapport.wav",
+    "Technicien/originaux/Quel basar.m4a": "Technicien/S_Voix_QuelBazar.wav",
+    "Technicien/originaux/Une Radio.m4a": "Technicien/S_Voix_Radio.wav"
   }
 }
