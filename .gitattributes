@@ -35,3 +35,6 @@
 # Texte : fins de ligne normalisées
 *.ini      text eol=lf
 *.uproject text eol=lf
+
+# Enregistrements de voix
+*.m4a filter=lfs diff=lfs merge=lfs -text

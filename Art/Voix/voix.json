@@ -1,0 +1,17 @@
+{
+  "_doc": "Voix du jeu. Chaque personnage a une chaine de traitement figee : ne pas la modifier, sinon les nouvelles repliques ne sonneront plus comme les anciennes. Regenerer avec : bash Art/Voix/traiter.sh",
+  "personnages": {
+    "Technicien": {
+      "source": "enregistrements de l'auteur (telephone, m4a 48 kHz mono)",
+      "filtre_ffmpeg": "highpass=f=70,afftdn=nf=-28,bass=g=2:f=120,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.25,areverse,loudnorm=I=-18:TP=-2,aresample=48000",
+      "format": "wav 48 kHz mono 16 bits"
+    }
+  },
+  "repliques": {
+    "Technicien/originaux/Début crash.m4a": "Technicien/S_Voix_DebutCrash.wav",
+    "Technicien/originaux/Et merde pas de courant.m4a": "Technicien/S_Voix_PasDeCourant.wav",
+    "Technicien/originaux/Devant la porte verrouillée.m4a": "Technicien/S_Voix_PorteVerrouillee.wav",
+    "Technicien/originaux/Coup de hache.m4a": "Technicien/S_Voix_CoupHache.wav",
+    "Technicien/originaux/Carburant.m4a": "Technicien/S_Voix_Carburant.wav"
+  }
+}
