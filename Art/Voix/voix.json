@@ -5,6 +5,43 @@
       "source": "enregistrements de l'auteur (telephone, m4a 48 kHz mono)",
       "filtre_ffmpeg": "highpass=f=70,afftdn=nf=-28,bass=g=2:f=120,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.25,areverse,loudnorm=I=-18:TP=-2,aresample=48000",
       "format": "wav 48 kHz mono 16 bits"
+    },
+    "Controleur": {
+      "personnage": "Contrôleur aérien de Lac-Morne (atelier et laboratoire)",
+      "source": "Voix intégrée de Chatterbox v3 (conds.pt des poids), synthétisée en français puis reconditionnée avec prepare_conditionals à 0.35. Sources propres en PCM 16 bits mono à 24 kHz.",
+      "texte_reference": "Ici la tour de contrôle. Le vent est faible, vous pouvez commencer votre approche. Rappelez en finale.",
+      "reference": "Art/Voix/Radio/Controleur/reference.wav",
+      "conditionnements": "Art/Voix/Radio/Controleur/conds.pt",
+      "prise": "Art/Voix/Radio/Controleur/prise.wav",
+      "texte": "Sylve quatre, ici contrôle Lac-Morne. Revenez vous poser, piste dégagée.",
+      "modele": "ChatterboxMultilingualTTS v3, chatterbox-tts 0.1.7, torch 2.6.0+cpu (4 threads)",
+      "poids": "/home/patou/Modeles/voix/chatterbox-mtl-v3/",
+      "fichiers": [
+        "t3_mtl23ls_v3.safetensors",
+        "s3gen.pt",
+        "ve.pt",
+        "grapheme_mtl_merged_expanded_v1.json",
+        "conds.pt"
+      ],
+      "graine": 4172,
+      "parametres": {
+        "language_id": "fr",
+        "exaggeration": 0.35,
+        "cfg_weight": 0.5,
+        "temperature": 0.72,
+        "repetition_penalty": 1.2,
+        "min_p": 0.05,
+        "top_p": 1.0
+      },
+      "script": "bash Art/Voix/Radio/generer.sh",
+      "reconstruction": "bash Art/Voix/Radio/generer.sh --reconstruire",
+      "effets": {
+        "commun": "Fin silencieuse réduite à 90 ms après le dernier échantillon au-dessus de 100/32768, suréchantillonnage x2. Gain global itératif mesuré par FFmpeg loudnorm à -18 LUFS, saturation douce tanh, plafond vérifié à -1 dBTP.",
+        "radio": "390–2850 Hz, compression RMS 35 ms, tanh, 360–2900 Hz, souffle rose, alternat et craquements. S_Tour répète le bloc deux fois, avec trois plages de souffle de 1,2 s.",
+        "murmure": "Reprises à 0/39/60 % de la prise, durée x1,07 par rééchantillonnage, 175–3400 Hz, compression, vocodeur à bruit 18 bandes, réflexions à 13/23/37/49 ms et réverbération courte, souffle croissant coupé net.",
+        "aucun": "Prise propre avec traitement commun uniquement."
+      },
+      "format": "wav 48 kHz mono 16 bits"
     }
   },
   "repliques": {
@@ -22,6 +59,10 @@
     "Technicien/originaux/Mail.m4a": "Technicien/S_Voix_Mail.wav",
     "Technicien/originaux/Rapport d’incidence.m4a": "Technicien/S_Voix_Rapport.wav",
     "Technicien/originaux/Quel basar.m4a": "Technicien/S_Voix_QuelBazar.wav",
-    "Technicien/originaux/Une Radio.m4a": "Technicien/S_Voix_Radio.wav"
+    "Technicien/originaux/Une Radio.m4a": "Technicien/S_Voix_Radio.wav",
+    "Technicien/originaux/Le cardena.m4a": "Technicien/S_Voix_Cadenas.wav",
+    "Technicien/originaux/Le labo.m4a": "Technicien/S_Voix_Labo.wav",
+    "Technicien/originaux/Après le murmure.m4a": "Technicien/S_Voix_ApresMurmure.wav",
+    "Technicien/originaux/La radio réglée.m4a": "Technicien/S_Voix_RadioReglee.wav"
   }
 }
